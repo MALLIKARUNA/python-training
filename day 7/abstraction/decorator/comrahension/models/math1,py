@@ -1,0 +1,21 @@
+# import math
+# res=math.addtion(2,8)
+# print(res)
+# varibls
+#data types
+#comments
+# input/output
+# opertor
+# condtional
+# llops
+# function (parametr argument and return)
+# string
+# data strutre ->list tuples dist methods
+# oops class obj,con,pills
+# advance topic->dunder method decorrator args,kwarg,camrahesions
+# lambad fuc eval,zip,map,filter,reduce
+# modules,packges
+# excption handling
+# file handling
+l=list(map(int ,input("enter teh number").split()))
+print(l)

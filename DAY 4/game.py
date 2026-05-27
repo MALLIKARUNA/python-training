@@ -1,0 +1,12 @@
+import random 
+choice =("rock " , "paper", "scissors")
+user_choice=input("enter your choice").lower()
+computer_choice=random.choice(choice)
+print("compter choice is", computer_choice)
+if user_choice==computer_choice: print("It's a tie!")
+elif user_choice=="paper" and computer_choice=="rock" : print("you win")
+elif user_choice=="scissors" and computer_choice=="paper" :print("you win")
+elif user_choice=="rock" and computer_choice=="scissors" :print("you win")
+elif user_choice=="rock" and computer_choice=="paper":print("you lose")
+elif user_choice not in choice:print("invalid input")
+else:print("invalid input")
